@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "W47KvIxMxSA=",
+  "success": true,
+  "projectFilePath": "/home/valdis/Рабочий стол/Учёба/Laba_1/fight2/MyConsoleTemplate.csproj",
+  "expectedPackageFiles": [
+    "/home/valdis/.nuget/packages/nstack.core/1.1.1/nstack.core.1.1.1.nupkg.sha512",
+    "/home/valdis/.nuget/packages/system.codedom/8.0.0/system.codedom.8.0.0.nupkg.sha512",
+    "/home/valdis/.nuget/packages/system.management/8.0.0/system.management.8.0.0.nupkg.sha512",
+    "/home/valdis/.nuget/packages/system.valuetuple/4.5.0/system.valuetuple.4.5.0.nupkg.sha512",
+    "/home/valdis/.nuget/packages/terminal.gui/1.17.1/terminal.gui.1.17.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json."
+    }
+  ]
+}
